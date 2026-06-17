@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'Page2.dart';
-
+import 'package:from_css_color/from_css_color.dart';
+import 'package:google_fonts/google_fonts.dart';
 void main() =>
     runApp(MaterialApp(debugShowCheckedModeBanner: false, home: home()));
 
@@ -37,7 +38,7 @@ class home extends StatelessWidget {
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadiusGeometry.circular(15.0),
                 ),
-                color: Color.fromRGBO(201, 208, 255, 1),
+                color:fromCssColor("#E5EEE4") ,
                 child: Center(
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -49,7 +50,7 @@ class home extends StatelessWidget {
                       Text(
                         "Alviatul Hasanah",
                         textAlign: TextAlign.center,
-                        style: TextStyle(
+                        style: GoogleFonts.poppins(
                           fontSize: 16,
                           color: Color.fromARGB(248, 6, 3, 53),
                         ),
@@ -58,7 +59,7 @@ class home extends StatelessWidget {
                       Text(
                         "Vacational High School Student at SMK Wikrama Bogor",
                         textAlign: TextAlign.center,
-                        style: TextStyle(
+                        style: GoogleFonts.poppins(
                           fontSize: 16,
                           color: Color.fromARGB(248, 2, 1, 24),
                         ),

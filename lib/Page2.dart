@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-
+import 'package:google_fonts/google_fonts.dart';
+import 'package:from_css_color/from_css_color.dart';
 class Page2 extends StatelessWidget {
   const Page2({Key? key}) : super(key: key);
 
@@ -32,7 +33,7 @@ class Page2 extends StatelessWidget {
 
               Text(
                 "Alviatul Hasanah",
-                style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                style: GoogleFonts.poppins(fontSize: 18, fontWeight: FontWeight.bold),
               ),
 
               SizedBox(height: 30),
@@ -51,7 +52,7 @@ class Page2 extends StatelessWidget {
                   children: [
                     Text(
                       "About",
-                      style: TextStyle(fontWeight: FontWeight.bold),
+                      style: GoogleFonts.poppins(fontWeight: FontWeight.bold),
                     ),
                     SizedBox(height: 8),
                     Text("Lorem ipsum dolor sit amet."),
@@ -65,7 +66,7 @@ class Page2 extends StatelessWidget {
                 margin: EdgeInsets.symmetric(horizontal: 20, vertical: 8),
                 padding: EdgeInsets.all(16),
                 decoration: BoxDecoration(
-                  color: Colors.blue.shade50,
+                  color: fromCssColor("#E5EEE4"),
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: Column(
@@ -73,7 +74,7 @@ class Page2 extends StatelessWidget {
                   children: [
                     Text(
                       "History",
-                      style: TextStyle(fontWeight: FontWeight.bold),
+                      style: GoogleFonts.poppins(fontWeight: FontWeight.bold),
                     ),
                     SizedBox(height: 8),
                     Text("Lorem ipsum dolor sit amet."),
@@ -97,7 +98,7 @@ class Page2 extends StatelessWidget {
                   children: [
                     Text(
                       "Skill",
-                      style: TextStyle(fontWeight: FontWeight.bold),
+                      style: GoogleFonts.poppins(fontWeight: FontWeight.bold),
                     ),
                     SizedBox(height: 10),
 
